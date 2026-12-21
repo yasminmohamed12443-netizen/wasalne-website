@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>وصلني — مشوارك علينا وطلبك علينا</title>
+<meta name="description" content="وصلني: خدمة توصيل ومشاوير — اطلب أي حاجة من أي مكان وإحنا نجيبها لباب البيت.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;700;800&family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- الهيدر -->
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/"><span class="brand-mark">W</span><span class="brand-word">WASSELNE</span></a>
+
+    <input type="checkbox" id="nav-check" class="nav-check">
+    <label for="nav-check" class="nav-burger" aria-label="القائمة">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/></svg>
+    </label>
+
+    <nav class="nav">
+      <a href="#/" data-nav="/">الرئيسية</a>
+      <a href="#/how" data-nav="/how">ازاي بشتغل</a>
+      <a href="#/order" data-nav="/order">اطلب حاجة</a>
+      <a href="#/shops" data-nav="/shops">المتاجر</a>
+      <a href="#/merchant" data-nav="/merchant">سجل محلك</a>
+      <a href="#/rider" data-nav="/rider">كن مندوب</a>
+    </nav>
+
+    <div class="header-actions">
+      <span class="lang-pill">العربية</span>
+      <span class="lang-pill">English</span>
+      <a class="btn btn-header" href="#/order">اطلب حاجة</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ===== صفحة الرئيسية: ترحيب فقط ===== -->
+<section class="page" data-page="/">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="hero-label">خدمة التوصيل المحلية الجديدة</p>
+        <h1 class="hero-title"><span>مشوارك علينا.</span><span class="mark">وطلبك علينا كمان.</span></h1>
+        <p class="hero-lede">من أول سندوتش طعمية لحد مشتريات البيت. اطلب اللي محتاجه من أي محل في مدينتك، والباقي علينا — توصيل سريع وتتبع بسيط.</p>
+        <div class="hero-actions">
+          <a class="btn btn-lime" href="#/order">اطلب دلوقتي</a>
+          <a class="btn btn-ghost" href="#/shops">شوف المحلات</a>
+        </div>
+        <p class="hero-note">✓ مستلمين محليين وموثوقين في مدينتك</p>
+      </div>
+
+      <div class="hero-visual">
+        <div class="phone">
+          <div class="phone-screen">
+            <div class="phone-appbar"><span class="brand-mark brand-mark--sm">W</span> وصلني على الطريق <span class="phone-tag">جديد</span></div>
+            <div class="phone-card">
+              <p class="phone-card-title">سندوتشات الطعمية</p>
+              <p class="phone-card-sub">جاهز للاستلام · ١٢ دقيقة</p>
+              <div class="phone-progress"><span></span></div>
+              <div class="phone-stops"><span>المحل</span><span>الطريق</span><span>عندك</span></div>
+            </div>
+            <p class="phone-label">تفاصيل الطلب</p>
+            <ul class="phone-list">
+              <li class="phone-item">✓ اسمك ورقمك</li>
+              <li class="phone-item">✓ طلبك من المحل</li>
+              <li class="phone-item">✓ العنوان والعلامة</li>
+            </ul>
+            <div class="phone-btn">تابع طلبك</div>
+          </div>
+        </div>
+        <div class="hero-chip">
+          <span class="hero-chip-icon">🛵</span>
+          <span><strong>مندوب قريب منك</strong><small>هيوصلك في أقل وقت</small></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="quick-section">
+    <div class="wrap">
+      <div class="quick-bar">
+        <a class="quick-link" href="#/how"><span class="quick-icon tone-mint">ℹ️</span> ازاي بشتغل</a>
+        <a class="quick-link" href="#/order"><span class="quick-icon tone-lime">🛍️</span> اطلب حاجة</a>
+        <a class="quick-link" href="#/shops"><span class="quick-icon tone-peach">🏪</span> اطلب من محل</a>
+        <a class="quick-link" href="#/contact"><span class="quick-icon tone-mint">📞</span> اتصل بينا</a>
+        <a class="quick-link" href="#/merchant"><span class="quick-icon tone-lime">🏬</span> سجل محلك</a>
+        <a class="quick-link" href="#/rider"><span class="quick-icon tone-peach">🛵</span> كن مندوب</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== صفحة ازاي بشتغل ===== -->
+<section class="page" data-page="/how" hidden>
+  <div class="section">
+    <div class="wrap">
+      <div class="needs-head">
+        <h2>ازاي وصلني بشتغل؟</h2>
+        <p>أربع خطوات بسيطة من الطلب لحد ما يوصل لبابك.</p>
+      </div>
+      <div class="steps steps--light">
+        <div class="step"><div class="step-top"><span class="step-num">١</span><span class="step-icon">📝</span></div><h3>اطلب</h3><p>اكتب اللي محتاجه وأين.</p></div>
+        <div class="step"><div class="step-top"><span class="step-num">٢</span><span class="step-icon">📞</span></div><h3>نتأكد من الطلب</h3><p>بنتصل بيك لتأكيد التفاصيل.</p></div>
+        <div class="step"><div class="step-top"><span class="step-num">٣</span><span class="step-icon">🏪</span></div><h3>المندوب يجيب طلبك</h3><p>بنشتري من المحل ونمشي.</p></div>
+        <div class="step"><div class="step-top"><span class="step-num">٤</span><span class="step-icon">🏠</span></div><h3>توصلك</h3><p>هنوصلهولك لباب البيت.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== صفحة اطلب حاجة ===== -->
+<section class="page" data-page="/order" hidden>
+  <div class="section">
+    <div class="wrap split">
+      <div class="card form-card">
+        <h2>طلبك من غير تعقيد</h2>
+        <p class="form-intro">املأ البيانات وهنتواصل معاك لتأكيد الطلب.</p>
+
+        <form id="order-form" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="fullname">اسمك بالكامل</label>
+              <input class="input" id="fullname" name="fullname" required placeholder="مثال: ياسمين محمد">
+            </div>
+            <div class="field">
+              <label for="phone">رقم الموبايل</label>
+              <input class="input ltr-input" id="phone" name="phone" required placeholder="01xxxxxxxxx">
+            </div>
+            <div class="field">
+              <label for="ordertype">نوع الطلب</label>
+              <select class="input" id="ordertype" name="ordertype">
+                <option>أكل ومشروبات</option>
+                <option>طلبات يومية</option>
+                <option>صيدلية</option>
+                <option>سوبر ماركت</option>
+                <option>حاجة تانية</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="area">منطقتك / أقرب علامة</label>
+              <input class="input" id="area" name="area" placeholder="مثال: شارع السوق">
+            </div>
+            <div class="field field--wide">
+              <label for="desc">ابدأ وصف الطلب</label>
+              <textarea class="input" id="desc" name="desc" rows="4" required placeholder="مثال: ٣ سندوتشات طعمية وعيش بلدي من محل كذا..."></textarea>
+            </div>
+          </div>
+          <div class="form-foot">
+            <button class="btn btn-lime" type="submit">إرسال الطلب</button>
+            <p class="form-note">✓ الطلب بيتأكد بالتليفون</p>
+          </div>
+          <div id="order-receipt" class="receipt" hidden></div>
+        </form>
+      </div>
+
+      <aside class="dark-panel">
+        <span class="panel-icon">🧺</span>
+        <h2>من الطعمية لحد طلبات البيت.</h2>
+        <p>أي حاجة محتاجها، من أي محل في مدينتك، ومندوبنا هيجيبهالك لبابك.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ===== صفحة المتاجر ===== -->
+<section class="page" data-page="/shops" hidden>
+  <div class="section">
+    <div class="wrap">
+      <div class="needs-head">
+        <h2>اكتشف محلات الصالحية</h2>
+        <p>محلات قريبة منك تطلب منها بوصلني.</p>
+      </div>
+
+      <div class="search-box">
+        <span>🔍</span>
+        <input class="search-input" id="shop-search" type="search" placeholder="دور على محل أو منتج...">
+        <button class="btn btn-lime search-btn" id="shop-search-btn" type="button">دور</button>
+      </div>
+
+      <div class="cat-grid" id="cat-grid">
+        <button class="cat-card is-active" data-cat="الكل"><span class="cat-icon tone-mint">✨</span> الكل</button>
+        <button class="cat-card" data-cat="صيدلية"><span class="cat-icon tone-peach">💊</span> صيدلية</button>
+        <button class="cat-card" data-cat="سوبر ماركت"><span class="cat-icon tone-lime">🛒</span> سوبر ماركت</button>
+        <button class="cat-card" data-cat="طلبات يومية"><span class="cat-icon tone-mint">🍞</span> طلبات يومية</button>
+        <button class="cat-card" data-cat="مأكولات"><span class="cat-icon tone-peach">🍽️</span> مأكولات</button>
+      </div>
+
+      <div class="results-head">
+        <p class="results-count" id="results-count"></p>
+        <button class="reset-link" id="reset-shops" type="button" hidden>↺ امسح البحث</button>
+      </div>
+
+      <div class="shop-grid" id="shop-grid"></div>
+      <p class="shops-note">المحلات المعروضة نموذج — تقدر تغيّرها في ملف الجافاسكريبت (قسم SHOPS).</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== صفحة سجل محلك ===== -->
+<section class="page" data-page="/merchant" hidden>
+  <div class="section">
+    <div class="wrap split">
+      <div class="card form-card">
+        <h2>سجل محلك على وصل</h2>
+        <p class="form-intro">أضف محلك وابدأ تستقبل طلبات من عملاء جدد.</p>
+        <form id="merchant-form" novalidate>
+          <div class="form-grid">
+            <div class="field"><label for="m-shop">اسم المحل</label><input class="input" id="m-shop" required></div>
+            <div class="field"><label for="m-name">اسمك بالكامل</label><input class="input" id="m-name" required></div>
+            <div class="field"><label for="m-cat">فئة المحل</label>
+              <select class="input" id="m-cat"><option>مطعم / كافيه</option><option>صيدلية</option><option>سوبر ماركت</option><option>طلبات يومية</option><option>أخرى</option></select>
+            </div>
+            <div class="field"><label for="m-phone">رقم التواصل</label><input class="input ltr-input" id="m-phone" required placeholder="01xxxxxxxxx"></div>
+            <div class="field field--wide"><label for="m-addr">العنوان بالكامل</label><input class="input" id="m-addr" required></div>
+            <div class="field field--wide"><label for="m-desc">وصف المنتجات أو الخدمات</label><textarea class="input" id="m-desc" rows="3"></textarea></div>
+          </div>
+          <div class="form-foot"><button class="btn btn-forest" type="submit">تسجيل المحل</button></div>
+          <div id="merchant-receipt" class="receipt" hidden></div>
+        </form>
+      </div>
+      <aside class="side-card side-card--mint">
+        <span class="panel-icon">🏪</span>
+        <h2>محلك يستاهل ينتشر</h2>
+        <p>سجل محلك مرة واحدة وابدأ توصلك الطلبات من عملاء في منطقتك.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ===== صفحة كن مندوب ===== -->
+<section class="page" data-page="/rider" hidden>
+  <div class="section">
+    <div class="wrap split">
+      <div class="card form-card">
+        <h2>مع وصل، كل مشوار بيفرق.</h2>
+        <p class="form-intro">اشتغل في وقتك وبدخلك كمان.</p>
+        <form id="rider-form" novalidate>
+          <div class="form-grid">
+            <div class="field"><label for="r-name">الاسم</label><input class="input" id="r-name" required></div>
+            <div class="field"><label for="r-phone">رقم الموبايل</label><input class="input ltr-input" id="r-phone" required placeholder="01xxxxxxxxx"></div>
+            <div class="field"><label for="r-city">المدينة</label>
+              <select class="input" id="r-city"><option>الصالحية الجديدة</option><option>الزقازيق</option><option>القاهرة</option><option>أخرى</option></select>
+            </div>
+          </div>
+          <div class="form-foot"><button class="btn btn-lime" type="submit">قدم كمندوب</button></div>
+          <div id="rider-receipt" class="receipt" hidden></div>
+        </form>
+      </div>
+      <aside class="side-card side-card--peach">
+        <span class="panel-icon">🛵</span>
+        <h2>شغل مرن</h2>
+        <p>أوقات مناسبة ليك ودخل إضافي كل أسبوع.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ===== صفحة اتصل بينا ===== -->
+<section class="page" data-page="/contact" hidden>
+  <div class="section">
+    <div class="wrap">
+      <div class="cta-card">
+        <div class="cta-inner">
+          <h2>محتاج حاجة؟ وصلني في ثانية.</h2>
+          <p>اكتب طلبك وهندبر المشوار عليك، أو كلمنا على رقمنا.</p>
+          <div class="cta-actions">
+            <a class="btn btn-lime" href="#/order">اطلب حاجة</a>
+            <a class="btn btn-ghost" href="#/shops">تصفح المحلات</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- الفوتر -->
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="#/"><span class="brand-mark brand-mark--sm">W</span><span class="brand-word">WASSELNE</span></a>
+      <p>وصلني — كل مشوار بيفرق. خدمة توصيل ومشاوير في مدينتك.</p>
+    </div>
+    <div class="footer-links">
+      <a href="#/how">ازاي بشتغل</a>
+      <a href="#/order">اطلب حاجة</a>
+      <a href="#/shops">المتاجر</a>
+      <a href="#/merchant">سجل محلك</a>
+      <a href="#/rider">كن مندوب</a>
+      <a href="#/contact">اتصل بينا</a>
+    </div>
+    <div class="footer-cta">
+      <p class="footer-cta-title">عندك سؤال؟</p>
+      <button class="footer-chat" type="button" id="footer-chat-btn">كلم وصلني</button>
+    </div>
+  </div>
+  <div class="wrap footer-base">
+    <p>© 2026 وصلني. كل الحقوق محفوظة.</p>
+<p>Made with eng yasmin</p>
+  </div>
+</footer>
+
+<!-- الشات -->
+<button class="chat-fab" id="chat-fab" type="button">💬 اسأل وصلني</button>
+<div class="chat-panel" id="chat-panel" hidden>
+  <div class="chat-head">
+    <span class="brand-mark brand-mark--sm">W</span>
+    <div><p class="chat-title">اسأل وصلني</p><p class="chat-sub">رد فوري على أسئلتك</p></div>
+    <button class="chat-close" id="chat-close" type="button" aria-label="إغلاق">✕</button>
+  </div>
+  <div class="chat-log" id="chat-log"></div>
+  <div class="chat-chips">
+    <button class="chip" type="button">إزاي أطلب؟</button>
+    <button class="chip" type="button">التوصيل بياخد قد إيه؟</button>
+    <button class="chip" type="button">إزاي أسجل محلي؟</button>
+  </div>
+  <form class="chat-form" id="chat-form">
+    <input class="chat-input" id="chat-input" placeholder="اكتب سؤالك هنا..." autocomplete="off">
+    <button class="chat-send" type="submit" aria-label="إرسال">➤</button>
+  </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
